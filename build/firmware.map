@@ -1,0 +1,321 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+                              build/startup.o (__libc_init_array)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 build/main.o
+ .data          0x00000000        0x0 build/main.o
+ .bss           0x00000000        0x0 build/main.o
+ .text          0x00000000        0x0 build/system_stm32f4xx.o
+ .data          0x00000000        0x0 build/system_stm32f4xx.o
+ .bss           0x00000000        0x0 build/system_stm32f4xx.o
+ .data.SystemCoreClock
+                0x00000000        0x4 build/system_stm32f4xx.o
+ .rodata.AHBPrescTable
+                0x00000000       0x10 build/system_stm32f4xx.o
+ .rodata.APBPrescTable
+                0x00000000        0x8 build/system_stm32f4xx.o
+ .text.SystemCoreClockUpdate
+                0x00000000       0xec build/system_stm32f4xx.o
+ .text          0x00000000       0x14 build/startup.o
+ .data          0x00000000        0x0 build/startup.o
+ .bss           0x00000000        0x0 build/startup.o
+ .text          0x00000000        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+ .data          0x00000000        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+ .bss           0x00000000        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00020000         xrw
+ROM              0x08000000         0x00080000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/main.o
+LOAD build/system_stm32f4xx.o
+LOAD build/startup.o
+START GROUP
+LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a
+LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a
+LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+END GROUP
+                0x20020000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x198
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x198 build/startup.o
+                0x08000000                g_pfnVectors
+                0x08000198                        . = ALIGN (0x4)
+
+.text           0x08000198       0xe8
+                0x08000198                        . = ALIGN (0x4)
+ *(.text)
+ *(.text*)
+ .text.main     0x08000198        0x8 build/main.o
+                0x08000198                main
+ .text._init    0x080001a0        0xc build/main.o
+                0x080001a0                _init
+ .text._fini    0x080001ac        0xc build/main.o
+                0x080001ac                _fini
+ .text.SystemInit
+                0x080001b8       0x28 build/system_stm32f4xx.o
+                0x080001b8                SystemInit
+ .text.Reset_Handler
+                0x080001e0       0x50 build/startup.o
+                0x080001e0                Reset_Handler
+ .text.Default_Handler
+                0x08000230        0x2 build/startup.o
+                0x08000230                DMA1_Stream3_IRQHandler
+                0x08000230                EXTI2_IRQHandler
+                0x08000230                DebugMon_Handler
+                0x08000230                SPI4_IRQHandler
+                0x08000230                TIM1_CC_IRQHandler
+                0x08000230                DMA2_Stream5_IRQHandler
+                0x08000230                HardFault_Handler
+                0x08000230                DMA1_Stream5_IRQHandler
+                0x08000230                SysTick_Handler
+                0x08000230                PVD_IRQHandler
+                0x08000230                SDIO_IRQHandler
+                0x08000230                TAMP_STAMP_IRQHandler
+                0x08000230                PendSV_Handler
+                0x08000230                NMI_Handler
+                0x08000230                EXTI3_IRQHandler
+                0x08000230                TIM1_UP_TIM10_IRQHandler
+                0x08000230                I2C3_ER_IRQHandler
+                0x08000230                EXTI0_IRQHandler
+                0x08000230                I2C2_EV_IRQHandler
+                0x08000230                DMA1_Stream2_IRQHandler
+                0x08000230                FPU_IRQHandler
+                0x08000230                UsageFault_Handler
+                0x08000230                DMA2_Stream2_IRQHandler
+                0x08000230                SPI1_IRQHandler
+                0x08000230                TIM1_BRK_TIM9_IRQHandler
+                0x08000230                DMA2_Stream3_IRQHandler
+                0x08000230                USART6_IRQHandler
+                0x08000230                DMA2_Stream0_IRQHandler
+                0x08000230                TIM4_IRQHandler
+                0x08000230                I2C1_EV_IRQHandler
+                0x08000230                DMA1_Stream6_IRQHandler
+                0x08000230                DMA1_Stream1_IRQHandler
+                0x08000230                TIM3_IRQHandler
+                0x08000230                RCC_IRQHandler
+                0x08000230                Default_Handler
+                0x08000230                EXTI15_10_IRQHandler
+                0x08000230                ADC_IRQHandler
+                0x08000230                DMA1_Stream7_IRQHandler
+                0x08000230                SPI5_IRQHandler
+                0x08000230                TIM5_IRQHandler
+                0x08000230                DMA2_Stream7_IRQHandler
+                0x08000230                I2C3_EV_IRQHandler
+                0x08000230                EXTI9_5_IRQHandler
+                0x08000230                RTC_WKUP_IRQHandler
+                0x08000230                SPI2_IRQHandler
+                0x08000230                MemManage_Handler
+                0x08000230                DMA1_Stream0_IRQHandler
+                0x08000230                SVC_Handler
+                0x08000230                EXTI4_IRQHandler
+                0x08000230                WWDG_IRQHandler
+                0x08000230                TIM2_IRQHandler
+                0x08000230                OTG_FS_WKUP_IRQHandler
+                0x08000230                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08000230                EXTI1_IRQHandler
+                0x08000230                USART2_IRQHandler
+                0x08000230                I2C2_ER_IRQHandler
+                0x08000230                DMA2_Stream1_IRQHandler
+                0x08000230                FLASH_IRQHandler
+                0x08000230                DMA2_Stream4_IRQHandler
+                0x08000230                BusFault_Handler
+                0x08000230                USART1_IRQHandler
+                0x08000230                OTG_FS_IRQHandler
+                0x08000230                SPI3_IRQHandler
+                0x08000230                DMA1_Stream4_IRQHandler
+                0x08000230                I2C1_ER_IRQHandler
+                0x08000230                DMA2_Stream6_IRQHandler
+                0x08000230                RTC_Alarm_IRQHandler
+ *fill*         0x08000232        0x2 
+ .text.__libc_init_array
+                0x08000234       0x4c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+                0x08000234                __libc_init_array
+ *(.glue_7)
+ .glue_7        0x08000280        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08000280        0x0 linker stubs
+ *(.eh_frame)
+ *(.init)
+ *(.fini)
+                0x08000280                        . = ALIGN (0x4)
+                0x08000280                        _etext = .
+
+.vfp11_veneer   0x08000280        0x0
+ .vfp11_veneer  0x08000280        0x0 linker stubs
+
+.v4_bx          0x08000280        0x0
+ .v4_bx         0x08000280        0x0 linker stubs
+
+.iplt           0x08000280        0x0
+ .iplt          0x08000280        0x0 build/startup.o
+
+.rel.dyn        0x08000280        0x0
+ .rel.iplt      0x08000280        0x0 build/startup.o
+
+.rodata         0x08000280        0x0
+                0x08000280                        . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+                0x08000280                        . = ALIGN (0x4)
+
+.ARM.extab      0x08000280        0x0
+                0x08000280                        . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x08000280                        . = ALIGN (0x4)
+
+.ARM            0x08000280        0x0
+                0x08000280                        . = ALIGN (0x4)
+                0x08000280                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08000280                        __exidx_end = .
+                0x08000280                        . = ALIGN (0x4)
+
+.preinit_array  0x08000280        0x0
+                0x08000280                        . = ALIGN (0x4)
+                0x08000280                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08000280                        PROVIDE (__preinit_array_end = .)
+                0x08000280                        . = ALIGN (0x4)
+
+.init_array     0x08000280        0x0
+                0x08000280                        . = ALIGN (0x4)
+                0x08000280                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+                0x08000280                        PROVIDE (__init_array_end = .)
+                0x08000280                        . = ALIGN (0x4)
+
+.fini_array     0x08000280        0x0
+                0x08000280                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x08000280                        . = ALIGN (0x4)
+                0x08000280                        _sidata = LOADADDR (.data)
+
+.data           0x20000000        0x0 load address 0x08000280
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+
+.igot.plt       0x20000000        0x0 load address 0x08000280
+ .igot.plt      0x20000000        0x0 build/startup.o
+                0x20000000                        . = ALIGN (0x4)
+
+.bss            0x20000000        0x0 load address 0x08000280
+                0x20000000                        _sbss = .
+                0x20000000                        __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ *(COMMON)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _ebss = .
+                0x20000000                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x20000000      0x600 load address 0x08000280
+                0x20000000                        . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x20000200                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000000      0x200 
+                0x20000600                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000200      0x400 
+                0x20000600                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x32
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x34 build/main.o
+ .ARM.attributes
+                0x00000034       0x34 build/system_stm32f4xx.o
+ .ARM.attributes
+                0x00000068       0x21 build/startup.o
+ .ARM.attributes
+                0x00000089       0x34 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+OUTPUT(build/firmware.elf elf32-littlearm)
+LOAD linker stubs
+LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a
+LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a
+LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+
+.debug_info     0x00000000      0x606
+ .debug_info    0x00000000       0xa3 build/main.o
+ .debug_info    0x000000a3      0x533 build/system_stm32f4xx.o
+ .debug_info    0x000005d6       0x30 build/startup.o
+
+.debug_abbrev   0x00000000      0x19c
+ .debug_abbrev  0x00000000       0x60 build/main.o
+ .debug_abbrev  0x00000060      0x118 build/system_stm32f4xx.o
+ .debug_abbrev  0x00000178       0x24 build/startup.o
+
+.debug_aranges  0x00000000       0x80
+ .debug_aranges
+                0x00000000       0x30 build/main.o
+ .debug_aranges
+                0x00000030       0x28 build/system_stm32f4xx.o
+ .debug_aranges
+                0x00000058       0x28 build/startup.o
+
+.debug_rnglists
+                0x00000000       0x52
+ .debug_rnglists
+                0x00000000       0x1f build/main.o
+ .debug_rnglists
+                0x0000001f       0x1a build/system_stm32f4xx.o
+ .debug_rnglists
+                0x00000039       0x19 build/startup.o
+
+.debug_line     0x00000000      0x2ad
+ .debug_line    0x00000000       0x61 build/main.o
+ .debug_line    0x00000061      0x1d6 build/system_stm32f4xx.o
+ .debug_line    0x00000237       0x76 build/startup.o
+
+.debug_str      0x00000000      0x363
+ .debug_str     0x00000000      0x363 build/main.o
+                                0x174 (size before relaxing)
+ .debug_str     0x00000363        0x0 build/system_stm32f4xx.o
+                                0x35f (size before relaxing)
+ .debug_str     0x00000363        0x0 build/startup.o
+                                 0x6c (size before relaxing)
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 build/main.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 build/system_stm32f4xx.o
+                                 0x46 (size before relaxing)
+
+.debug_frame    0x00000000       0xec
+ .debug_frame   0x00000000       0x68 build/main.o
+ .debug_frame   0x00000068       0x58 build/system_stm32f4xx.o
+ .debug_frame   0x000000c0       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a(libc_a-init.o)
+
+.debug_line_str
+                0x00000000       0x50
+ .debug_line_str
+                0x00000000       0x50 build/startup.o
